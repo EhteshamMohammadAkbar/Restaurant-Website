@@ -1,0 +1,110 @@
+<!DOCTYPE html>
+<html lang="en">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Menu | Foodie House</title>
+
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+        <div class="logo">
+            Foodie<span>House</span>
+        </div>
+
+        <ul class="nav-links">
+            <li><a href="/">Home</a></li>
+            <li><a href="/menu">Menu</a></li>
+            <li><a href="/#about">About</a></li>
+            <li><a href="/#contact">Contact</a></li>
+        </ul>
+
+        <div class="nav-buttons">
+
+            <a href="/cart" class="cart-btn">
+                🛒 Cart
+            </a>
+
+            <a href="/login" class="login-btn">
+                Login
+            </a>
+
+            <a href="/signup" class="signup-btn">
+                Sign Up
+            </a>
+
+        </div>
+
+    </nav>
+
+
+    <section class="menu-section">
+
+        <div class="section-title">
+
+            <p>OUR MENU</p>
+
+            <h1>Choose Your Favorite Food</h1>
+
+        </div>
+
+
+        <div class="menu-grid">
+
+            <% menuItems.forEach(item=> { %>
+
+                <div class="food-card">
+
+                    <img src="<%= item.image %>" alt="<%= item.name %>">
+
+                    <div class="food-content">
+
+                        <h2>
+                            <%= item.name %>
+                        </h2>
+
+                        <p>
+                            <%= item.description %>
+                        </p>
+
+                        <div class="food-bottom">
+
+                            <span class="price">
+                                Rs. <%= item.price %>
+                            </span>
+
+                            <button class="order-btn">
+                                Add to Cart
+                            </button>
+
+                        </div>
+
+                    </div>
+
+                </div>
+
+                <% }) %>
+
+        </div>
+
+    </section>
+
+
+    <footer>
+
+        <p>
+            © 2026 Foodie House. All Rights Reserved.
+        </p>
+
+    </footer>
+
+    <script src="/JavaScript/script.js"></script>
+</body>
+
+</html>

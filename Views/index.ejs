@@ -1,0 +1,352 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+
+    <title>Foodie House | Restaurant</title>
+
+    <link rel="stylesheet" href="/style.css">
+</head>
+
+<body>
+
+    <nav class="navbar">
+
+    <div class="logo">
+        Foodie<span>House</span>
+    </div>
+
+    <ul class="nav-links">
+        <li><a href="/">Home</a></li>
+        <li><a href="/menu">Menu</a></li>
+        <li><a href="/#about">About</a></li>
+        <li><a href="/#contact">Contact</a></li>
+    </ul>
+
+    <div class="nav-buttons">
+
+        <% if (user) { %>
+
+            <span class="welcome-user">
+                Welcome, <%= user.name %>
+            </span>
+
+            <a href="/logout" class="login-btn">
+                Logout
+            </a>
+
+        <% } else { %>
+
+            <a href="/login" class="login-btn">
+                Login
+            </a>
+
+            <a href="/signup" class="signup-btn">
+                Sign Up
+            </a>
+
+        <% } %>
+
+    </div>
+
+</nav>
+
+
+    <!-- Hero Section -->
+    <section class="hero">
+
+        <div class="hero-content">
+
+            <p class="small-title">WELCOME TO FOODIE HOUSE</p>
+
+            <h1>
+                Delicious Food
+                <br>
+                <span>Made With Love</span>
+            </h1>
+
+            <p class="hero-text">
+                Enjoy fresh, delicious and mouth-watering meals
+                prepared specially for you.
+            </p>
+
+            <div class="hero-buttons">
+                <a href="/menu" class="primary-btn">Explore Menu</a>
+                <a href="/signup" class="secondary-btn">Join Us</a>
+            </div>
+
+        </div>
+
+    </section>
+
+
+    <!-- About -->
+   <section class="about-section" id="about">
+
+    <div class="section-title">
+        <p>ABOUT US</p>
+        <h1>Welcome to Foodie House</h1>
+    </div>
+
+    <div class="about-content">
+
+        <div class="about-image">
+
+            <img
+                src="https://images.unsplash.com/photo-1515003197210-e0cd71810b5f?auto=format&fit=crop&w=800&q=80"
+                alt="Foodie House Restaurant"
+            >
+
+        </div>
+
+
+        <div class="about-text">
+
+            <h2>Good Food. Good Mood.</h2>
+
+            <p>
+                At Foodie House, we believe that great food brings
+                people together. Our goal is to serve delicious,
+                fresh and high-quality meals that make every visit
+                special.
+            </p>
+
+            <p>
+                From tasty burgers and crispy fries to delicious
+                pizzas and refreshing drinks, every dish is prepared
+                with care using quality ingredients.
+            </p>
+
+            <div class="about-features">
+
+                <div class="feature-card">
+                    <span>🍔</span>
+                    <h3>Fresh Food</h3>
+                    <p>Fresh ingredients in every meal.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span>⚡</span>
+                    <h3>Fast Service</h3>
+                    <p>Quick preparation and delivery.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span>⭐</span>
+                    <h3>Best Quality</h3>
+                    <p>Quality food at reasonable prices.</p>
+                </div>
+
+                <div class="feature-card">
+                    <span>❤️</span>
+                    <h3>Made With Love</h3>
+                    <p>Prepared with passion and care.</p>
+                </div>
+
+            </div>
+
+            <a href="/menu" class="primary-btn">
+                Explore Our Menu
+            </a>
+
+        </div>
+
+    </div>
+
+</section>
+
+    <!-- Contact -->
+   <section class="contact-section" id="contact">
+
+    <div class="section-title">
+
+        <p>GET IN TOUCH</p>
+
+        <h1>Contact Foodie House</h1>
+
+    </div>
+
+    <div class="contact-container">
+
+        <div class="contact-info">
+
+            <h2>We'd Love To Hear From You</h2>
+
+            <p>
+                Have a question, suggestion or feedback?
+                Send us a message and our team will get
+                back to you soon.
+            </p>
+
+            <div class="contact-detail">
+                📍 Karachi, Pakistan
+            </div>
+
+            <div class="contact-detail">
+                📞 +92 3142217948
+            </div>
+
+            <div class="contact-detail">
+                ✉️ shariqsheikh4004@gmail.com
+            </div>
+
+        </div>
+
+
+        <div class="contact-form">
+
+            <form action="/contact" method="POST">
+
+                <div class="input-group">
+
+                    <label>Full Name</label>
+
+                    <input
+                        type="text"
+                        name="name"
+                        placeholder="Enter your name"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>Email</label>
+
+                    <input
+                        type="email"
+                        name="email"
+                        placeholder="Enter your email"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>Phone Number</label>
+
+                    <input
+                        type="text"
+                        name="phone"
+                        placeholder="Enter your phone"
+                        required
+                    >
+
+                </div>
+
+
+                <div class="input-group">
+
+                    <label>Message</label>
+
+                    <textarea
+                        name="message"
+                        rows="6"
+                        placeholder="Write your message..."
+                        required
+                    ></textarea>
+
+                </div>
+
+
+                <button
+                    type="submit"
+                    class="order-btn"
+                >
+                    Send Message
+                </button>
+
+            </form>
+
+        </div>
+
+    </div>
+
+</section>
+
+
+<!-- Footer -->
+
+<footer class="footer">
+
+    <div class="footer-container">
+
+        <div class="footer-about">
+
+            <h2>
+                Foodie<span>House</span>
+            </h2>
+
+            <p>
+                Delicious food, fresh ingredients and
+                memorable moments. Your favorite restaurant
+                for every occasion.
+            </p>
+
+        </div>
+
+
+        <div class="footer-links">
+
+            <h3>Quick Links</h3>
+
+            <a href="/">Home</a>
+
+            <a href="/menu">Menu</a>
+
+            <a href="/#about">About</a>
+
+            <a href="/#contact">Contact</a>
+
+        </div>
+
+
+        <div class="footer-contact">
+
+            <h3>Contact Us</h3>
+
+            <p>📍 Karachi, Pakistan</p>
+
+            <p>📞 +92 3142217948</p>
+
+            <p>✉️ shariqsheikh4004@gmail.com</p>
+
+        </div>
+
+
+        <div class="footer-hours">
+
+            <h3>Opening Hours</h3>
+
+            <p>Monday - Friday</p>
+            <strong>11:00 AM - 11:00 PM</strong>
+
+            <p>Saturday - Sunday</p>
+            <strong>12:00 PM - 12:00 AM</strong>
+
+        </div>
+
+    </div>
+
+
+    <div class="footer-bottom">
+
+        <p>
+            © 2026 Ehtesham Mohammad Akbar. All Rights Reserved.
+        </p>
+
+        <p>
+            Made with ❤️ for food lovers
+        </p>
+
+    </div>
+
+</footer>
+
+<!-- Footer -->
+
